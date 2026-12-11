@@ -145,6 +145,7 @@ d'origine sont :
 | **Modules**                | Surtitre, titre, texte, une carte par module           | Si **Afficher** est coché et qu'il y a une carte    |
 | **Enseignement supérieur** | Surtitre, titre, texte, une carte par point            | Si **Afficher** est coché et qu'il y a une carte    |
 | **Chez vous**              | Surtitre, titre, texte, une carte par besoin           | Si **Afficher** est coché et qu'il y a une carte    |
+| **Vos données**            | Surtitre, titre, texte, une carte par engagement       | Si **Afficher** est coché et qu'il y a une carte    |
 | **Tarifs & Devis**         | Surtitre, titre, texte, cartes tarifées et conditions  | Si **Afficher** est coché et qu'il y a une carte    |
 | **Mise en service**        | Surtitre, titre, texte, une carte par étape            | Si **Afficher** est coché et qu'il y a une carte    |
 | **Foire aux questions**    | Surtitre, titre, questions et réponses                 | Si **Afficher** est coché et qu'il y a une question |
@@ -301,8 +302,17 @@ Quelques conventions de saisie donnent leur forme aux parties :
   mention comme « Nouveau ».
 - **Cartes Référentiels** : le titre est la question, la description la
   réponse, et **Où cela se règle** la troisième colonne du tableau.
-- **En bref**, **Enseignement supérieur** et **Chez vous** : le titre
-  suffit ; la description, facultative, s'affiche dessous.
+- **En bref**, **Enseignement supérieur**, **Chez vous** et **Vos
+  données** : le titre suffit ; la description, facultative, s'affiche
+  dessous. **Vos données** répond à « Comment mes données sont-elles
+  gérées ? » (un chemin en trois temps, puis une carte par engagement) ;
+  elle se place après la mise en service et son lien est dans le menu
+  « Aussi sur le site ».
+- **Cartes Enseignements** : l'accroche peut commencer par les publics du
+  pôle séparés par « · ». La carte du pôle scolaire et celle du pôle
+  supérieur et professionnel affichent leur prix à partir des tarifs
+  réglés dans **Conditions tarifaires** ; n'écrivez jamais un montant
+  dans le texte.
 
 L'en-tête de la mise en page **Illustrée** rappelle aussi, sous les
 boutons, que les admissions en ligne sont gratuites un an, renouvelables,
@@ -323,9 +333,25 @@ jour à côté :
   maintenance, plus l'hébergement clé en main s'il est choisi.
 - La GED et les modules complémentaires restent « Sur devis » ; la note
   sous le total rappelle la durée de la démonstration.
+- **Commander** ouvre un formulaire (nom, établissement, téléphone,
+  e-mail, ville, précisions) qui prépare le message de commande avec les
+  offres choisies ; le visiteur l'envoie lui-même par e-mail ou par
+  WhatsApp, rien n'est enregistré sur la plateforme. **Télécharger en PDF**
+  remet le devis affiché, calculé dans le navigateur, dans la langue de la
+  page.
+- **Recevoir mon devis** reste le parcours qui ouvre un espace gratuit.
 
 Le texte d'introduction par défaut cite le taux de maintenance réglé
 dans **Conditions tarifaires** : changer le taux met le texte à jour.
+
+### Pages légales
+
+Le pied de la vitrine renvoie vers trois pages publiques, en français et
+en anglais : **Mentions légales** (`/mentions-legales`), **Conditions
+d'utilisation** (`/conditions`) et **Confidentialité**
+(`/confidentialite`). Leur texte est livré avec l'application et ne se
+modifie pas depuis l'écran **Vitrine** : un changement passe par une mise
+à jour de la plateforme.
 
 ## Traiter les demandes de contact
 

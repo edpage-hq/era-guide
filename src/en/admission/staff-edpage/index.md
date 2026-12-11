@@ -123,20 +123,21 @@ the **Page sections** block (the order of the parts and the added
 sections). It then lists each part in display order, and ends with
 **Labels** and **Sharing and search**. The original parts are:
 
-| Part                           | Editable content                             | Shown                                         |
-| ------------------------------ | -------------------------------------------- | --------------------------------------------- |
-| **Header**                     | Eyebrow, headline title and text             | Always                                        |
-| **In short**                   | One card per point (four recommended)        | If **Show** is ticked and there is a card     |
-| **Levels**                     | Eyebrow, title, text, one card per pôle      | If **Show** is ticked and there is a card     |
-| **Free offer**                 | Eyebrow, title and text                      | If **Show** is ticked                         |
-| **Curricula**                  | Eyebrow, title, text, one card per table row | If **Show** is ticked and there is a card     |
-| **Modules**                    | Eyebrow, title, text, one card per module    | If **Show** is ticked and there is a card     |
-| **Higher education**           | Eyebrow, title, text, one card per point     | If **Show** is ticked and there is a card     |
-| **On site**                    | Eyebrow, title, text, one card per need      | If **Show** is ticked and there is a card     |
-| **Pricing & quote**            | Eyebrow, title, text, priced cards and terms | If **Show** is ticked and there is a card     |
-| **Onboarding**                 | Eyebrow, title, text, one card per step      | If **Show** is ticked and there is a card     |
-| **Frequently asked questions** | Eyebrow, title, questions and answers        | If **Show** is ticked and there is a question |
-| **Contact**                    | Eyebrow, title and text above the form       | Always                                        |
+| Part                           | Editable content                              | Shown                                         |
+| ------------------------------ | --------------------------------------------- | --------------------------------------------- |
+| **Header**                     | Eyebrow, headline title and text              | Always                                        |
+| **In short**                   | One card per point (four recommended)         | If **Show** is ticked and there is a card     |
+| **Levels**                     | Eyebrow, title, text, one card per pôle       | If **Show** is ticked and there is a card     |
+| **Free offer**                 | Eyebrow, title and text                       | If **Show** is ticked                         |
+| **Curricula**                  | Eyebrow, title, text, one card per table row  | If **Show** is ticked and there is a card     |
+| **Modules**                    | Eyebrow, title, text, one card per module     | If **Show** is ticked and there is a card     |
+| **Higher education**           | Eyebrow, title, text, one card per point      | If **Show** is ticked and there is a card     |
+| **On site**                    | Eyebrow, title, text, one card per need       | If **Show** is ticked and there is a card     |
+| **Your data**                  | Eyebrow, title, text, one card per commitment | If **Show** is ticked and there is a card     |
+| **Pricing & quote**            | Eyebrow, title, text, priced cards and terms  | If **Show** is ticked and there is a card     |
+| **Onboarding**                 | Eyebrow, title, text, one card per step       | If **Show** is ticked and there is a card     |
+| **Frequently asked questions** | Eyebrow, title, questions and answers         | If **Show** is ticked and there is a question |
+| **Contact**                    | Eyebrow, title and text above the form        | Always                                        |
 
 The page's drawings (the header's dashboard and family portal, the levels
 timeline, the application form, the report card, the payment tracking,
@@ -271,8 +272,15 @@ A few typing conventions shape the parts:
   "- " lines show as tags. The **Badge** adds a note such as "New".
 - **Curricula cards**: the title is the question, the description the
   answer, and **Where it is set** the table's third column.
-- **In short**, **Higher education** and **On site**: the title is
-  enough; the optional description shows under it.
+- **In short**, **Higher education**, **On site** and **Your data**: the
+  title is enough; the optional description shows under it. **Your data**
+  answers "How is my data handled?" (a three-step path, then one card per
+  commitment); it sits after onboarding and is linked from the "Also on
+  the site" menu.
+- **Curricula-level cards (Teaching)**: the tagline may start with the
+  pôle's audiences separated by "·". The school pôle and the higher and
+  professional pôle cards show their price from the rates set under
+  **Pricing terms**; never write an amount in the text.
 
 The **Illustrated** header also states, under the buttons, that online
 admissions are free for a year, renewable, and the demo length, taken from
@@ -290,9 +298,23 @@ Visitors tick the modules they want; the estimate updates beside them:
   plus managed hosting when it is chosen.
 - Document management and the additional modules stay "On quote"; the
   note under the total gives the demo's length.
+- **Order** opens a form (name, school, phone, e-mail, city, details) that
+  prepares the order message with the chosen offers; the visitor sends it
+  by e-mail or WhatsApp themselves, nothing is stored on the platform.
+  **Download as PDF** hands over the displayed quote, computed in the
+  browser, in the page's language.
+- **Get my quote** remains the path that opens a free space.
 
 The default introduction quotes the maintenance rate set under **Pricing
 terms**: changing the rate updates the text.
+
+### Legal pages
+
+The landing page's footer links to three public pages, in French and
+English: **Legal notice** (`/mentions-legales`), **Terms of use**
+(`/conditions`) and **Privacy** (`/confidentialite`). Their text ships
+with the application and cannot be edited from the **Landing page**
+screen: a change goes through a platform update.
 
 ## Handling contact requests
 

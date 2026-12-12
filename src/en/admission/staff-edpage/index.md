@@ -298,12 +298,18 @@ Visitors tick the modules they want; the estimate updates beside them:
   plus managed hosting when it is chosen.
 - Document management and the additional modules stay "On quote"; the
   note under the total gives the demo's length.
-- **Order** opens a form (name, school, phone, e-mail, city, details) that
+- **Order** opens a form (name, school, phone, e-mail, city, optional referral code, details) that
   prepares the order message with the chosen offers; the visitor sends it
   by e-mail or WhatsApp themselves, nothing is stored on the platform.
   **Download as PDF** hands over the displayed quote, computed in the
   browser, in the page's language.
 - **Get my quote** remains the path that opens a free space.
+- Both forms offer an optional **Referral code**: the code of the
+  independent sales representative, business referrer or influence partner
+  of the edPage network who introduced ERA. It is free text (40 characters
+  at most) and grants nothing by itself. For a quote it shows on the
+  request's card under **Quotes** in the staff panel, so the team can check
+  the code and credit the right person.
 
 The default introduction quotes the maintenance rate set under **Pricing
 terms**: changing the rate updates the text.

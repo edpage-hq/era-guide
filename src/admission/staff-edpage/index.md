@@ -334,12 +334,18 @@ jour à côté :
 - La GED et les modules complémentaires restent « Sur devis » ; la note
   sous le total rappelle la durée de la démonstration.
 - **Commander** ouvre un formulaire (nom, établissement, téléphone,
-  e-mail, ville, précisions) qui prépare le message de commande avec les
+  e-mail, ville, code de parrainage facultatif, précisions) qui prépare le message de commande avec les
   offres choisies ; le visiteur l'envoie lui-même par e-mail ou par
   WhatsApp, rien n'est enregistré sur la plateforme. **Télécharger en PDF**
   remet le devis affiché, calculé dans le navigateur, dans la langue de la
   page.
 - **Recevoir mon devis** reste le parcours qui ouvre un espace gratuit.
+- Les deux formulaires proposent un **Code de parrainage** facultatif : le
+  code du commercial indépendant, de l'apporteur d'affaires ou du partenaire
+  d'influence du réseau edPage qui a fait découvrir ERA. Il est saisi
+  librement (40 caractères au plus) et n'accorde rien tout seul. Pour un
+  devis, il apparaît sur la fiche de **Devis** du panneau staff, pour que
+  l'équipe vérifie le code et rattache la vente à la bonne personne.
 
 Le texte d'introduction par défaut cite le taux de maintenance réglé
 dans **Conditions tarifaires** : changer le taux met le texte à jour.
